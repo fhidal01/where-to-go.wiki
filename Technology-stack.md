@@ -9,5 +9,5 @@ Nodejs
 * Firebase Functions Backend Nodejs logic
 
 ## Build process tools
-* Front End: Angular CLI
-* Continuous Integration: Travis CI
+* **Front End:** Angular CLI
+* **Continuous Integration:** Travis CI
